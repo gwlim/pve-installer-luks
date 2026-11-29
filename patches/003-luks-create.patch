@@ -68,8 +68,8 @@
 +    if ($encrypt) {
 +        my $cryptdev = $osdev;
 +        $cryptdev =~ s/^.*[\/]//;
-+        syscmd("cryptsetup luksFormat -q $osdev <<< $octets");
-+        syscmd("cryptsetup luksOpen -q $osdev ${cryptdev}_crypt <<< $octets");
++        syscmd("cryptsetup luksFormat -q $osdev <<< '$octets'");
++        syscmd("cryptsetup luksOpen -q $osdev ${cryptdev}_crypt <<< '$octets'");
 +        $osdev = "/dev/mapper/${cryptdev}_crypt";
 +    }
 +
