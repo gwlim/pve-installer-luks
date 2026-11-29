@@ -4,11 +4,11 @@
      debugsh || true
  fi
  
-+apt install /tmp/cryptsetup_* \
-+            /tmp/cryptsetup-bin_* \
-+            /tmp/libcryptsetup12_* \
-+            /tmp/keyutils_* \
-+            /tmp/cryptsetup-initramfs_*
++apt-get -y install /tmp/cryptsetup_* \
++                   /tmp/cryptsetup-bin_* \
++                   /tmp/libcryptsetup12_* \
++                   /tmp/keyutils_* \
++                   /tmp/cryptsetup-initramfs_*
 +
  # add custom DHCP options for auto installer
  if [ $start_auto_installer -ne 0 ]; then

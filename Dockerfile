@@ -1,8 +1,8 @@
-FROM debian:trixie-20260713
+FROM debian:trixie-20261123
 
-ENV PROXMOX_ISO="proxmox-ve_9.2-1.iso"
+ENV PROXMOX_ISO="proxmox-ve_9.3-1.iso"
 ENV PROXMOX_ISO_URL="http://download.proxmox.com/iso/"
-ENV PROXMOX_ISO_SHA256="4e88fe416df9b527624a175f24c9aa07c714d3332afb1ee3dbf3879573ef2c6c"
+ENV PROXMOX_ISO_SHA256="cc4fc97b9ac3a5712ad5b665195753571923a18e11f5c2ebb113fdc29a50bd36"
 
 RUN apt-get update -y && \
     apt-get install --no-install-recommends -y curl patch squashfs-tools xorriso && \

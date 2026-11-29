@@ -6,6 +6,7 @@ on:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
+  ISO_VERSION: "9.3-1"
 
 jobs:
   build-and-upload:
@@ -33,7 +34,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tag_name: "build-${{ github.ref_name }}-${{ github.sha }}"
-          name: "Build ${{ github.ref_name }} ${{ env.BUILD_DATE }}"
+          tag_name: "build-${{ env.ISO_VERSION }}-${{ github.sha }}"
+          name: "Build ${{ env.ISO_VERSION }} ${{ env.BUILD_DATE }}"
           files: |
             ./iso/*.iso
